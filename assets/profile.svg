@@ -1,0 +1,29 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="title desc">
+  <title id="title">정찬수 · Industrial Data Systems</title>
+  <desc id="desc">설비 신호가 OPC UA 수집기를 거쳐 실시간 데이터베이스로 전달되는 흐름</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#365050"/></pattern>
+    <path id="trace" d="M454 111h26l9 -12 10 25 13 -48 14 69 12 -34h58l19 -26h80l18 26h157"/>
+  </defs>
+  <style>
+    .pulse { stroke-dasharray: 30 570; animation: flow 4s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -600; } }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
+  </style>
+  <rect width="960" height="220" rx="14" fill="#101e20"/>
+  <rect x="432" width="528" height="220" fill="url(#grid)"/>
+  <g font-family="Consolas, monospace" fill="#99e3c4">
+    <text x="38" y="54" font-size="16" letter-spacing="2">INDUSTRIAL DATA SYSTEMS</text>
+    <text x="38" y="132" font-size="62" font-weight="700" fill="#f1f6ec" font-family="Malgun Gothic, sans-serif">정찬수</text>
+    <text x="40" y="176" font-size="20" fill="#bad0cb">@jungchansoo</text>
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <use href="#trace" stroke="#608f81" stroke-width="2"/>
+      <use href="#trace" class="pulse" stroke="#b4ffce" stroke-width="4"/>
+    </g>
+    <g fill="#102322" stroke="#9ae7c3" stroke-width="2">
+      <circle cx="454" cy="111" r="5"/><rect x="647" y="77" width="16" height="16" rx="3"/>
+      <path d="M870 99q18 -9 36 0v24q-18 9 -36 0z M870 99q18 9 36 0"/>
+    </g>
+    <g font-size="16" fill="#c0d6cf"><text x="449" y="176">OPC UA</text><text x="612" y="176">Collector</text><text x="866" y="176">RTDB</text></g>
+  </g>
+</svg>
