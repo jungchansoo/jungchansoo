@@ -1,4 +1,4 @@
-﻿![정찬수 | Backend & Industrial Software](assets/profile.svg)
+![정찬수 | Backend & Industrial Software](assets/profile.svg)
 
 [기술 블로그 ↗](https://velog.io/@chansoo/posts) · 카카오톡 `coo33h`
 
@@ -6,12 +6,20 @@
 
 **참여 현장**　S사(조선) · Y사(화학) · I사(소재) · H사(정유) · P사(철강) · P사(발전)
 
-| 기술 분야 | 사용 기술 |
+## 기술 스택
+
+| 분야 | 사용 기술 |
 | --- | --- |
-| 산업 통신 · 외부 시스템 연동 | OPC UA, OPC DA, CCI CAKE, ibaHD |
-| 실시간 데이터베이스 · 마이그레이션 | Rust, Python, SQL, PostgreSQL |
-| 공정 분석 · 모니터링 | Python, TypeScript, JavaScript, React, Plotly |
-| 설치 · 운영 환경 | Windows, Windows Sandbox, Docker, Docker Compose |
+| 언어 | Rust, Python, Java, Kotlin, C#, C, TypeScript, JavaScript, SQL, PowerShell |
+| 백엔드 · API | FastAPI, Pydantic, Uvicorn, Django, Spring MVC, Spring Boot, Spring Security, Axum, Tokio, gRPC, Protocol Buffers |
+| 프런트엔드 | React, Vite, React Router, TanStack Query, Zustand, Redux, Axios, Ant Design, HTML, CSS |
+| 차트 · 인터랙티브 UI | Plotly, Apache ECharts, Chart.js, Recharts, React Flow, Konva |
+| 데이터베이스 · 데이터 접근 | PostgreSQL, ClickHouse, SQLite, Oracle, MySQL, MariaDB, MongoDB, H2, Firebase, MyBatis, JDBC |
+| 산업 통신 · 이력 시스템 | OPC UA, OPC DA, Modbus TCP/RTU, MQTT, CCI CAKE, CCI Historian SDK, ibaHD |
+| 메시징 · 캐시 | Apache Kafka, RabbitMQ, NATS, Redis, Valkey |
+| 수치 해석 · 공정 데이터 분석 | NumPy, pandas, SciPy, statsmodels, scikit-learn, Numba, python-control, Matplotlib, openpyxl |
+| 데스크톱 · 모바일 · 임베디드 | .NET, Windows Forms, Tkinter, Android, Raspberry Pi |
+| 인프라 · 빌드 · 테스트 | AWS, Docker, Docker Compose, Windows Sandbox, GitHub Actions, Cargo, ESLint, unittest |
 
 ## 팀 · 개인 프로젝트
 
