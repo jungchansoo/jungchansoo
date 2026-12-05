@@ -1,32 +1,26 @@
-﻿# 정찬수 · 백엔드 개발자
+﻿# 정찬수 · 소프트웨어 개발자
 
-Java와 Spring으로 웹 서비스를 만들고, 산업 현장에서 쓰는 데이터 수집·이전 도구를 개발합니다. 화면에서 시작한 요청이 API를 거쳐 DB에 어떻게 기록되는지 추적하고, 여러 요청이 겹칠 때도 데이터가 일관되게 처리되도록 만드는 데 강점이 있습니다.
+설비 신호를 수집하는 Rust 서비스부터 공정 데이터를 조회하는 Python API와 TypeScript 화면까지 개발합니다. 시스템 사이에서 데이터가 끊기는 지점을 찾아 고치고, 현장에서 설치하고 업데이트할 수 있는 형태로 배포하는 일까지 맡아 왔습니다.
 
 [기술 블로그](https://velog.io/@chansoo/posts) · 카카오톡 `coo33h`
 
-## 대표 프로젝트
+## 기업 프로젝트 · 사내 개발
 
-### [Study With Me](https://github.com/jungchansoo/backend-team4) · 스터디카페 예약 서비스
+| 프로젝트 | 사용 기술 | 담당한 일 |
+| --- | --- | --- |
+| 포○코 · 공정 분석 | Python, TypeScript | 설비 이력 조회 API와 공정 추세·배치 분석 화면을 개발하고 설치 프로그램의 업데이트 처리를 개선했습니다. |
+| 사내 개발 · 산업용 실시간 데이터베이스 | Rust, OPC UA | 설비 데이터 수집과 현재값·이력 조회 기능을 개발하고 Windows 폐쇄망 배포를 구성했습니다. |
+| 사내 개발 · 데이터 이전 도구 | Python | 기존 설비 이력을 새 DB로 옮기는 배치 전송과 중단된 작업의 재개 기능을 개발했습니다. |
+| 사내 개발 · 설비 모니터링 | Python, TypeScript | 설비 태그와 규칙을 조회하는 API 및 대시보드 개발에 참여했습니다. |
 
-**Java · Spring MVC · MyBatis · Oracle · JSP · JavaScript**
+## 팀 · 개인 프로젝트
 
-백엔드 4팀의 최종 프로젝트로, **카페 선택부터 좌석·스터디룸 예약, 사물함 이용까지 사용자 측 핵심 기능 개발을 주도했습니다.**
+| 프로젝트 | 사용 기술 | 담당한 일 |
+| --- | --- | --- |
+| 캡스톤 · 스마트 디퓨저 | Android, Java, Python, Raspberry Pi, Firebase | 앱에서 기기를 등록·공유하는 화면과 라즈베리 파이의 무선 연결·디퓨저 제어 코드를 개발했습니다. |
+| [Study With Me](https://github.com/jungchansoo/backend-team4) · 스터디카페 예약 | Java, Spring MVC, MyBatis, Oracle | 사용자 측 예약 기능을 주도했습니다. 좌석·스터디룸 예약, 이용권 잔여 시간 계산, 사물함 이용과 지도 기반 지점 선택을 구현했습니다. |
+| [DBP Messenger](https://github.com/jungchansoo/DBP_Messenger-main) · 데스크톱 메신저 | C#, Windows Forms | 친구 목록과 채팅 화면을 구현했습니다. |
+| [Instagram Clone](https://github.com/jungchansoo/instagram_clone) · 웹 앱 | Python, Django, React, TypeScript | 사용자 API와 회원가입·로그인 화면을 개발했습니다. |
+| [BoardApp](https://github.com/jungchansoo/BoardApp) · 게시판 | Java, Servlet, JDBC, H2 | 로그인과 게시글 작성·조회·수정·삭제를 구현했습니다. |
 
-- **예약 처리** — 좌석 선택 화면과 예약 처리를 연결하고, 동시 요청 처리와 이용권 잔여 시간 계산을 구현했습니다.
-- **시설 이용** — 스터디룸 예약과 사물함 이용 기능을 개발하고, 지도로 카페를 찾거나 메인 화면으로 돌아와도 선택한 지점이 유지되도록 구현했습니다.
-
-[내 커밋 보기](https://github.com/jungchansoo/backend-team4/commits?author=jungchansoo)
-
-## 기술과 경험
-
-| 분야 | 주로 다룬 기술과 작업 |
-| --- | --- |
-| 백엔드 | Java, Spring MVC·Boot, MyBatis, SQL · 예약 로직과 데이터 접근 계층 구현 |
-| 웹 | TypeScript, JavaScript, React, Python, Django · 사용자 화면과 API 개발 |
-| 산업 데이터 · 비공개 프로젝트 | OPC UA, 실시간 데이터베이스(RTDB) · 설비 데이터 수집, 마이그레이션 성능 개선, 폐쇄망 배포 |
-
-## 그 밖의 공개 작업
-
-- [DBP Messenger](https://github.com/jungchansoo/DBP_Messenger-main) · C#과 Windows Forms로 구현한 친구 목록과 채팅 화면
-- [Instagram Clone](https://github.com/jungchansoo/instagram_clone) · Django 사용자 API와 React·TypeScript 회원가입·로그인 화면
-- [백준 문제 풀이](https://github.com/jungchansoo/Baekjoon-Problem-Solutions) · Java 알고리즘 풀이 모음
+알고리즘 풀이도 기록하고 있습니다. [백준 Java 풀이](https://github.com/jungchansoo/Baekjoon-Problem-Solutions)
